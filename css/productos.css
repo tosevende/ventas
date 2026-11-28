@@ -181,12 +181,24 @@
     background: #E99BC4;
 }
 
+.product-detail-page .color-rosado {
+    background: #F7ABD1;
+}
+
 .product-detail-page .color-verde-azulado {
     background: #4F9290;
 }
 
+.product-detail-page .color-violeta {
+    background: #BOA3D6;
+}
+
 .product-detail-page .color-azul-grisáceo {
     background: #9AAEC4;
+}
+
+.product-detail-page .color-azul-vibrante {
+    background: #1A7DC4;
 }
 
 .product-detail-page .color-gris-oscuro {
