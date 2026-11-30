@@ -269,6 +269,25 @@
     background: #302B2B;
 }
 
+.product-detail-page .color-cafe-rojizo {
+    background: #91645C;
+}
+
+.product-detail-page .color-terracota {
+    background: #C75941;
+}
+
+.product-detail-page .color-verde-oliva {
+    background: #383727;
+}
+
+.product-detail-page .color-verde-salvia {
+    background: #5B3A21;
+}
+
+.product-detail-page .color-beige-arena {
+    background: #D2B282;
+}
 /* TALLAS */
 
 .product-detail-page .size-options {
